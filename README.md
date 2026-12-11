@@ -5,14 +5,18 @@ SELECT * FROM coffee;
 -- 1 row returned. Agora sim, podemos começar.
 ```
 
-**Especialista em Dados / GTM Engineer** em Brasília/DF. Há mais de 20 anos transformando dados bagunçados em decisão: análise, pipelines e automação para times de vendas e operações.
+**Especialista em Dados / GTM Engineer** em Brasília/DF, na interseção entre **operações comerciais, engenharia de dados, automação e IA aplicada**. Há mais de 20 anos transformando processos manuais e baseados em planilhas em produtos escaláveis, auditáveis e orientados a dados.
 
-### O que eu faço
+Atuo de ponta a ponta: da investigação de causa raiz em SQL e arquitetura de produto ao desenvolvimento de aplicações web internas, *Docs-as-Code* e fluxos com IA sob governança *human-in-the-loop*.
 
-- 🔧 **Pipelines de dados** que rodam sem acordar ninguém de madrugada
-- 🧮 **SQL e Python** como língua nativa (Trino, Presto, PostgreSQL, BigQuery, Pandas)
-- ☁️ **GCP** — BigQuery, Dataform, Cloud Run e amigos
-- 📊 **GTM / Revenue Operations** — CRM, forecast e a arte de validar quem é dono da oportunidade
+### O que eu construo
+
+- 🛠️ **Produtos internos de dados** — aplicações web (Python, SQL, HTML/JS) que substituem planilhas em processos críticos de governança de vendas e qualidade de CRM, com controle de acesso, testes automatizados e trilha de auditoria
+- 🔁 **Governança closed-loop** — auditoria de CRM e revisões pós-fechamento conectadas, com indicadores executivos de valor
+- 🤖 **IA aplicada com governança** — fluxos multi-agente *human-in-the-loop* para revisão de SQL/código, documentação e triagem operacional, com medição de impacto
+- 🔎 **Qualidade de dados** — investigação de causa raiz em consultas SQL de larga escala e pipelines analíticos
+- 📚 **Docs-as-Code** — hubs de documentação operacional em Git/Markdown com revisão por pares
+- ☁️ **Stack do dia a dia** — SQL (Trino, Presto, PostgreSQL, BigQuery), Python (Pandas), GCP (BigQuery, Dataform, Cloud Run)
 
 ### Fora do terminal
 
