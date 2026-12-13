@@ -26,9 +26,12 @@ Atuo de ponta a ponta: da investigação de causa raiz em SQL e arquitetura de p
 
 ### Projetos por aqui
 
-- [Opportunity-Owner-Change-Validation](https://github.com/mateussfernandess/Opportunity-Owner-Change-Validation) — validação de troca de dono em CRM com Python e Pandas
-- [team-skills](https://github.com/mateussfernandess/team-skills) — skills para agentes de IA trabalharem em equipe
-- [ComprasDaCasa](https://github.com/mateussfernandess/ComprasDaCasa) — porque até a lista de compras merece um repositório
-- [rentgenious](https://github.com/mateussfernandess/rentgenious) — machine learning para predição de aluguel (arquivo de origem, 2021)
+- [gtm-territory-engine](https://github.com/mateussfernandess/gtm-territory-engine) — motor declarativo de territórios de vendas: regras em YAML, balanceamento com capacidade e diff de snapshots com o motivo explicado
+- [corporate-travel-lakehouse](https://github.com/mateussfernandess/corporate-travel-lakehouse) — lakehouse medallion de viagens corporativas com checks de qualidade SQL e falhas injetadas de propósito (dados sintéticos)
+- [agent-ops-orchestrator](https://github.com/mateussfernandess/agent-ops-orchestrator) — orquestrador de agentes com allowlist de ferramentas, aprovação humana e log de decisões que não aceita UPDATE nem DELETE
+- [data-guardrails](https://github.com/mateussfernandess/data-guardrails) — detecta fan-out em joins e tabelas paradas antes que virem número errado no fechamento
+- [invoice-extract-hitl](https://github.com/mateussfernandess/invoice-extract-hitl) — extração de faturas com IA, confiança por campo e fila de revisão humana
+- [painel-legislativo](https://github.com/mateussfernandess/painel-legislativo) — PECs da Câmara e do Senado com dados abertos, DuckDB e o tempo que cada uma está parada
+- [excel-evidence-kit](https://github.com/mateussfernandess/excel-evidence-kit) — compara duas planilhas e gera um workbook de evidência para auditoria e conciliação
 
 > Os bootcamps de 2021 ficam como estão: todo pipeline tem uma camada bronze.
