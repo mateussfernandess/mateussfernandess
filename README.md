@@ -37,4 +37,6 @@ Atuo de ponta a ponta: da investigação de causa raiz em SQL e arquitetura de p
 - [sales-file-validator](https://github.com/mateussfernandess/sales-file-validator) — o arquivo de vendas passa pela porta antes de virar número: regras em YAML, relatório HTML/XLSX e exit code para CI
 - [anac-tarifas-pipeline](https://github.com/mateussfernandess/anac-tarifas-pipeline) — quanto custa voar no Brasil: microdados públicos da ANAC, DuckDB e painel com o recorte em destaque
 
+- [ops-request-portal](https://github.com/mateussfernandess/ops-request-portal) — o "pode subir" sai do chat e vira trilha de auditoria: quem pede não aprova, cada passo vira evento com hash
+
 > Os bootcamps de 2021 ficam como estão: todo pipeline tem uma camada bronze.
