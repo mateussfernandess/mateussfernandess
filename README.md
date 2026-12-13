@@ -34,4 +34,7 @@ Atuo de ponta a ponta: da investigação de causa raiz em SQL e arquitetura de p
 - [painel-legislativo](https://github.com/mateussfernandess/painel-legislativo) — PECs da Câmara e do Senado com dados abertos, DuckDB e o tempo que cada uma está parada
 - [excel-evidence-kit](https://github.com/mateussfernandess/excel-evidence-kit) — compara duas planilhas e gera um workbook de evidência para auditoria e conciliação
 
+- [sales-file-validator](https://github.com/mateussfernandess/sales-file-validator) — o arquivo de vendas passa pela porta antes de virar número: regras em YAML, relatório HTML/XLSX e exit code para CI
+- [anac-tarifas-pipeline](https://github.com/mateussfernandess/anac-tarifas-pipeline) — quanto custa voar no Brasil: microdados públicos da ANAC, DuckDB e painel com o recorte em destaque
+
 > Os bootcamps de 2021 ficam como estão: todo pipeline tem uma camada bronze.
