@@ -28,6 +28,7 @@ Atuo de ponta a ponta: da investigação de causa raiz em SQL e arquitetura de p
 
 - [gtm-territory-engine](https://github.com/mateussfernandess/gtm-territory-engine) — motor declarativo de territórios de vendas: regras em YAML, balanceamento com capacidade e diff de snapshots com o motivo explicado
 - [corporate-travel-lakehouse](https://github.com/mateussfernandess/corporate-travel-lakehouse) — lakehouse medallion de viagens corporativas com checks de qualidade SQL e falhas injetadas de propósito (dados sintéticos)
+- [travel-lakehouse-gcp](https://github.com/mateussfernandess/travel-lakehouse-gcp) — o par cloud do corporate-travel-lakehouse: mesma disciplina medallion, modelada para BigQuery + Dataform. Dados sintéticos.
 - [agent-ops-orchestrator](https://github.com/mateussfernandess/agent-ops-orchestrator) — orquestrador de agentes com allowlist de ferramentas, aprovação humana e log de decisões que não aceita UPDATE nem DELETE
 - [data-guardrails](https://github.com/mateussfernandess/data-guardrails) — detecta fan-out em joins e tabelas paradas antes que virem número errado no fechamento
 - [invoice-extract-hitl](https://github.com/mateussfernandess/invoice-extract-hitl) — extração de faturas com IA, confiança por campo e fila de revisão humana
